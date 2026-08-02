@@ -1,4 +1,4 @@
-CMake_Minimum_Required (VERSION 3.1)
+CMake_Minimum_Required (VERSION 4.0)
 Project (shippy C)
 
 #Path options
